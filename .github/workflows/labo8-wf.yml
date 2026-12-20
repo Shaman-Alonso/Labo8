@@ -22,5 +22,6 @@ jobs:
       - name: Build and push
         uses: docker/build-push-action@v7
         with:
+          context: ./app
           push: true
           tags: shamanalonso/as-laboratorio-8-web:latest
